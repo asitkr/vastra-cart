@@ -14,3 +14,7 @@
     }
   }
 }
+
+.group:hover .marquee {
+  animation-play-state: paused;
+}

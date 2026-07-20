@@ -6,7 +6,7 @@ const Layout = ({ children }) => {
     <>
       <Header />
 
-      <main className="mx-6">
+      <main className="mx-0 sm:mx-6">
         {children}
       </main>
 
